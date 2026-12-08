@@ -8,7 +8,7 @@ WindowsのデスクトップにVRMアバターを表示して、台詞を声で�
 
 ※表示例です。モデルは含まれません。自分のVRMモデルを用意してください。
 
-https://github.com/user-attachments/assets/6c9cee9f-0474-41fa-9549-130b57313115
+https://github.com/user-attachments/assets/cf773fbd-dead-4f2c-93b5-ac817b4d4055
 
 ## 含まれるもの／含まれないもの
 
